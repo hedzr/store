@@ -19,7 +19,7 @@ replace github.com/hedzr/store => ../..
 // replace github.com/hedzr/store/providers/file => ../../providers/file
 
 require (
-	github.com/hashicorp/hcl/v2 v2.25.0
+	github.com/hashicorp/hcl/v2 v2.26.0
 	github.com/hedzr/store v1.4.11
 	github.com/zclconf/go-cty v1.20.1
 )
